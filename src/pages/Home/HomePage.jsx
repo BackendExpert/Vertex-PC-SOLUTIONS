@@ -1,9 +1,10 @@
 import React from 'react'
 import Hero from './Hero'
-import Category from './category'
+
 import HotSales from './HotSales'
 import BestSales from './BestSales'
 import Reviews from './Reviews'
+import Category from './Category'
 
 const HomePage = () => {
     return (
